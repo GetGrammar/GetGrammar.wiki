@@ -1,0 +1,1 @@
+![](https://yadi.sk/i/B0uGoJS909mAoA)
